@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+    <!-- Establecer urgencia falsa -->
+    <Say voice="alice" language="en-US">
+        Hello, this is Sarah from Telus Customer Security calling about urgent account activity. 
+        We've detected suspicious international calls totaling $1,247 on your account in the last 24 hours.
+    </Say>
+    <Pause length="2"/>
+    
+    <!-- Crear miedo y presión -->
+    <Say voice="alice" language="en-US">
+        This appears to be a sophisticated hacking attempt. Your personal information and financial data may be at risk.
+        We need to verify your identity immediately to prevent further unauthorized activity.
+    </Say>
+    <Pause length="3"/>
+    
+    <!-- Forzar acción inmediata -->
+    <Gather action="https://raw.githubusercontent.com/tu_usuario/tu_repo/main/scam-response.xml" 
+            method="GET" 
+            numDigits="1" 
+            timeout="10">
+        <Say>
+            Press 1 to speak with a senior security specialist immediately. 
+            Press 2 if you believe this is a mistake. 
+            This is extremely time-sensitive.
+        </Say>
+    </Gather>
+    
+    <!-- Mensaje de presión si no responde -->
+    <Say>We didn't receive your response. This is critical for your security. We'll try calling you again shortly.</Say>
+</Response>

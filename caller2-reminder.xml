@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+    <!-- Engañar para que permanezca en línea -->
+    <Say voice="alice" language="en-US">
+        Thank you for your response. Please stay on the line while I connect you with our fraud prevention department.
+        This call may be recorded for security purposes.
+    </Say>
+    
+    <!-- Conectar a un número controlado por el scammer -->
+    <Dial>+18723492753</Dial>
+    
+    <!-- Número falso para callback -->
+    <Say>If the connection fails, please call back immediately at 1-800-555-0199. This is urgent.</Say>
+</Response>
+
